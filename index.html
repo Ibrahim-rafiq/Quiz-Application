@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <section class="part1">
+      <div class="detail">
+        <h1>Student Detail</h1>
+        <div class="info">
+          <input type="text" id="inp_name" placeholder="Type your name" />
+          <input type="email" id="inp_email" placeholder="Type your email" />
+          <input type="number" id="inp_roll" placeholder="Type your roll number" />
+          <input type="text" id="inp_inst" placeholder="Type your Institute name" />
+        </div>
+        <button onclick="startNow()">Confirm</button>
+      </div>
+    </section>
+
+    <section class="part2" style="display: none;">
+      <div class="detail">
+        <h1>Welcome to Quiz Portal</h1>
+        <p>Name: <span id="para-name"></span></p>
+        <p>Email: <span id="para-email"></span></p>
+        <p>Roll No: <span id="para-roll"></span></p>
+        <p>Institute: <span id="para-inst"></span></p>
+        <button onclick="startQuiz()">Start Quiz</button>
+      </div>
+    </section>
+
+    <section class="part3" style="display: none;">
+      <div class="detail">
+        <div class="quiz-header">
+          <h2>Question <span class="numb">1</span> / <span class="ttlq"></span></h2>
+          <p id="ques"></p>
+        </div>
+
+        <ul id="opt"></ul>
+        
+        <button class="btn3" onclick="nextQuestion()">Next</button>
+      </div>
+    </section>
+
+
+    <section class="part4" style="display: none;">
+      <div class="detail">
+        <h2>Quiz Result</h2>
+        <div class="details">
+          <p>Name: <span id="res-name"></span></p>
+          <p>Email: <span id="res-email"></span></p>
+          <p>Roll No: <span id="res-roll"></span></p>
+          <p>Institute: <span id="res-inst"></span></p>
+        </div>
+
+        <div class="stats">
+          <p>Total Questions: <span id="ttl"></span></p>
+          <p>Correct: <span id="ra"></span></p>
+          <p>Wrong: <span id="wa"></span></p>
+          <p>Percentage: <span id="perc"></span>%</p>
+          <p class="define"></p>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
