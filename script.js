@@ -79,16 +79,24 @@ function nextQuestion() {
   let selected = document.querySelector('input[name="answer"]:checked');
   if (!selected) {
     alert("first select the answer");
+    return;
   }
-  if(selected === quesArray[counter].answer);
-   correct++;
-   counter++;
-   if(counter < quesArray.length){
-     showQuestion();
-   }else{
-      showResult();
-   }
+
+  let userAns = selected.value;
+
+  if (userAns === quesArray[counter].answer) {
+    correct++;
+  }
+
+  counter++;
+
+  if (counter < quesArray.length) {
+    showQuestion();
+  } else {
+    showResult();
+  }
 }
+
 
 function showResult() {
   part3.style.display = "none";
