@@ -80,8 +80,8 @@ function nextQuestion() {
   if (!selected) {
     alert("first select the answer");
   }
-  if(selected === quesArray[counter].answer);
-   correct++;
+  if(selected === quesArray[counter].answer){
+   correct++;}
    counter++;
    if(counter < quesArray.length){
      showQuestion();
